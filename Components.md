@@ -9,6 +9,6 @@
 * TSSS brushless mini water pump
 
 ### Software
-* Raspbian Stretch Lite - OS for the Raspberry Pi 
-* lighttpd - Webserver
-* wiringPi - Library for controling GPIO Pins
+* [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/) - OS for the Raspberry Pi 
+* [lighttpd](https://www.lighttpd.net/) - Webserver
+* [wiringPi](http://wiringpi.com/) - Library for controling GPIO Pins

@@ -8,3 +8,7 @@
 * KY72-UK - Servomotor from Kuman
 * TSSS brushless mini water pump
 
+### Software
+* Raspbian Stretch Lite - OS for the Raspberry Pi 
+* lighttpd - Webserver
+* wiringPi - Library for controling GPIO Pins

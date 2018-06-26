@@ -1,6 +1,6 @@
 ### Components
 For complete details about the components have a look at `Documentation/parts.xlsx`
-* Raspberry Pi 2
+* Raspberry Pi Modell B rev 2
 * SunFounder 5V I²C 20x4 LCD Display Module
 * 5 channel logic level shifter
 * DHT22 - Temperature and Humidity Sensor 
